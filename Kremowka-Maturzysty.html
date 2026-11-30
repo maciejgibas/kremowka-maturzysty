@@ -1168,7 +1168,7 @@ function dotView(round) {
   return {
     html: () => `
       <div class="screen-body">
-        <span class="kicker">${round === 1 ? 'Próba nr 1' : 'Próba nr 2 · ołówek napapieżony'}</span>
+        <span class="kicker">${round === 1 ? 'Próba nr 1' : 'Próba nr 2 · ołówek naładowany'}</span>
         <h2>DOTKNIJ KROPKI SWOIM LEGENDARNYM OŁÓWKIEM.</h2>
         <div class="dot-board" id="board">
           <button type="button" class="dot" id="dot" aria-label="Kropka – dotknij ołówkiem"></button>
@@ -1294,7 +1294,7 @@ const VIEWS = {
       <div class="screen-body reveal">
         <div class="pencil-wrap error-pencil"><div class="shake-host">${pencilSVG({ broken: true })}</div></div>
         <h2 class="glitch-text">COŚ TU SIĘ NIE ZGADZA…</h2>
-        <p class="lead">TEN OŁÓWEK JEST OSZUKANY. ALBO SIĘ ROZPAPIEŻYŁ.</p>
+        <p class="lead">TEN OŁÓWEK JEST OSZUKANY ALBO STRACIŁ SWOJĄ MOC!</p>
         <p class="text">Potrzebna będzie interwencja specjalna.</p>
       </div>
       <div class="screen-actions late">
@@ -1317,11 +1317,11 @@ const VIEWS = {
         <div class="card">
           <p><strong>Znajdź na naszym stoisku wydrukowaną w 3D figurkę Jana Pawła II.</strong> Dotknij jej delikatnie, aby przywrócić ołówkowi właściwą moc.</p>
         </div>
-        <p class="lead" id="napapiezenie">Operacja napapieżenia w toku…</p>
+        <p class="lead" id="ladowanie">Operacja ładowania ołówka w toku…</p>
         <p class="small">Telefon nie widzi figurki – liczymy na Twoje słowo honoru 🤝</p>
       </div>
       <div class="screen-actions">
-        ${btn('FIGURINE_TOUCHED', '<span class="emoji" aria-hidden="true">✨</span>FIGURKA DOTKNIĘTA — NAPAPIEŻONO!', 'btn-gold')}
+        ${btn('FIGURINE_TOUCHED', '<span class="emoji" aria-hidden="true">✨</span>FIGURKA DOTKNIĘTA – OŁÓWEK NAŁADOWANY!', 'btn-gold')}
       </div>`,
   },
 
@@ -1329,7 +1329,7 @@ const VIEWS = {
     html: () => `
       <div class="screen-body">
         <div class="halo-wrap">${haloSVG()}<div class="pencil-mini"><div class="shake-soft">${pencilSVG()}</div></div></div>
-        <h2>Trwa napapieżanie…</h2>
+        <h2>Trwa ładowanie ołówka…</h2>
         <div class="card loader">
           <ol class="loader-steps" id="steps">
             <li><span class="tick">✓</span><span>Kalibracja ołówka…</span></li>
@@ -1377,7 +1377,7 @@ const VIEWS = {
     html: () => `
       <div class="screen-body">
         <div class="halo-wrap pop-in">${haloSVG()}<div class="pencil-mini">${pencilSVG()}</div></div>
-        <h2>OŁÓWEK ZOSTAŁ POMYŚLNIE NAPAPIEŻONY!</h2>
+        <h2>OŁÓWEK ZOSTAŁ POMYŚLNIE NAŁADOWANY!</h2>
         <p class="text">Moc przywrócona. Grafit lśni. Można działać.</p>
       </div>
       <div class="screen-actions">
@@ -1521,7 +1521,7 @@ const VIEWS = {
     html: () => `
       <div class="screen-body compact">
         <div class="hero-art tiny float">${kremowkaSVG({ cap: true, sparkles: true, face: 'wow' })}</div>
-        <h2>GRATULACJE! ZDOBYWASZ KREMÓWKOWE BŁOGOSŁAWIEŃSTWO MATURZYSTY!</h2>
+        <h2>GRATULACJE! ZDOBYWASZ KREMÓWKOWE SZCZĘŚCIE MATURZYSTY!</h2>
         <p class="lead">Legenda głosi, że szczęście na maturze sprzyja tym, którzy odbiorą breloczek ze stoiska UPJPII i zjedzą przy nim własnoręcznie przygotowaną kremówkę.</p>
         <p class="text">Nie gwarantujemy setki z matematyki. Ale dobry humor już zdecydowanie tak.</p>
         <div class="card card-gold">
@@ -1533,6 +1533,7 @@ const VIEWS = {
       </div>
       <div class="screen-actions">
         ${downloadBtn('maturzysta', 'POBIERZ TAJNY PRZEPIS MATURZYSTY')}
+        <a class="btn btn-primary" href="https://rekrutacja.upjp2.edu.pl" target="_blank" rel="noopener" id="recruit"><span class="emoji" aria-hidden="true">🎓</span>REKRUTACJA NA UPJPII</a>
         ${btn('RESTART', 'ZAGRAJ PONOWNIE', 'btn-ghost')}
       </div>`,
     mount() {

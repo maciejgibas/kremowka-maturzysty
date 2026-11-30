@@ -1,7 +1,7 @@
 // Service worker: zapisuje całą grę w pamięci telefonu, więc po pierwszym
 // wczytaniu działa także bez internetu (przydatne przy słabym Wi-Fi na targach).
 // Po każdej zmianie plików podbij VERSION, żeby telefony pobrały nową wersję.
-const VERSION = 'kremowka-v1';
+const VERSION = 'kremowka-v2';
 const ASSETS = [
   './',
   'index.html',
